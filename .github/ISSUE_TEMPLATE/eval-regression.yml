@@ -1,0 +1,49 @@
+name: Evaluation regression
+description: Report a false trigger, missed trigger, or quality-assertion failure.
+title: "eval: "
+labels: [evaluation]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Regression type
+      options:
+        - False positive trigger
+        - False negative trigger
+        - Fact lookup quality
+        - Build quality
+        - Improvement quality
+        - Review quality
+        - Reference overloading
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt or authorized fixture
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Observed outcome
+    validations:
+      required: true
+  - type: textarea
+    id: assertion
+    attributes:
+      label: Proposed pass assertion
+      description: State observable behavior, not preferred wording.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Client/model/version
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Fixture checks
+      options:
+        - label: The prompt and artifacts are original, authorized, and stripped of private data.
+          required: true

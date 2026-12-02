@@ -1,0 +1,133 @@
+/*
+ * Generic semantic web starting points for apple-interface-design.
+ * These are HOUSE defaults, not Apple system colors, metrics, or official tokens.
+ * Change them to fit the product and verify computed contrast in every state.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  --surface-canvas: #f6f7f9;
+  --surface-primary: #ffffff;
+  --surface-secondary: #eef0f3;
+  --surface-overlay: rgb(255 255 255 / 88%);
+
+  --content-primary: #15171a;
+  --content-secondary: #5d6470;
+  --content-inverse: #ffffff;
+
+  --action-primary: #005bd8;
+  --action-primary-hover: #004bb3;
+  --action-on-primary: #ffffff;
+  --status-danger: #b42318;
+  --status-success: #18794e;
+  --focus-ring: #1a73e8;
+  --separator: rgb(21 23 26 / 16%);
+
+  --radius-control: 0.625rem;
+  --radius-surface: 0.875rem;
+  --target-touch: 2.75rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  --motion-fast: 120ms;
+  --motion-standard: 200ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --material-fallback: #ffffff;
+  --material-translucent: rgb(255 255 255 / 76%);
+  --material-blur: 1.25rem;
+  --material-saturation: 1.25;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-canvas: #0d0f12;
+    --surface-primary: #17191e;
+    --surface-secondary: #22252b;
+    --surface-overlay: rgb(23 25 30 / 88%);
+
+    --content-primary: #f4f5f7;
+    --content-secondary: #bdc3ce;
+    --content-inverse: #111318;
+
+    --action-primary: #7aabff;
+    --action-primary-hover: #9fc2ff;
+    --action-on-primary: #111318;
+    --status-danger: #ff8d85;
+    --status-success: #68d5a5;
+    --focus-ring: #9fc2ff;
+    --separator: rgb(244 245 247 / 18%);
+
+    --material-fallback: #17191e;
+    --material-translucent: rgb(23 25 30 / 78%);
+  }
+}
+
+:focus-visible {
+  outline: 0.1875rem solid var(--focus-ring);
+  outline-offset: 0.1875rem;
+}
+
+[data-material="overlap"] {
+  background: var(--material-fallback);
+  border: 1px solid var(--separator);
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  [data-material="overlap"] {
+    background: var(--material-translucent);
+    backdrop-filter:
+      blur(var(--material-blur))
+      saturate(var(--material-saturation));
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  [data-material="overlap"] {
+    background: var(--material-fallback);
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-standard: 0ms;
+  }
+
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (forced-colors: active) {
+  :root {
+    --surface-canvas: Canvas;
+    --surface-primary: Canvas;
+    --surface-secondary: Canvas;
+    --surface-overlay: Canvas;
+    --content-primary: CanvasText;
+    --content-secondary: CanvasText;
+    --content-inverse: Canvas;
+    --action-primary: LinkText;
+    --action-primary-hover: LinkText;
+    --action-on-primary: Canvas;
+    --status-danger: CanvasText;
+    --status-success: CanvasText;
+    --focus-ring: Highlight;
+    --separator: CanvasText;
+    --material-fallback: Canvas;
+    --material-translucent: Canvas;
+  }
+
+  [data-material="overlap"] {
+    backdrop-filter: none;
+    border-color: CanvasText;
+  }
+}

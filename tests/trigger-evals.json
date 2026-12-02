@@ -1,0 +1,72 @@
+[
+  {
+    "id": "trigger-ios-build",
+    "should_trigger": true,
+    "prompt": "Build this SwiftUI settings screen so it feels native on iPhone and supports Dynamic Type."
+  },
+  {
+    "id": "trigger-macos-review",
+    "should_trigger": true,
+    "prompt": "Review this macOS document window: toolbar, sidebar, menu commands, keyboard flow, and resize behavior."
+  },
+  {
+    "id": "trigger-liquid-glass",
+    "should_trigger": true,
+    "prompt": "Should this custom tab bar use clear or regular Liquid Glass over video?"
+  },
+  {
+    "id": "trigger-motion-without-apple-keyword",
+    "should_trigger": true,
+    "prompt": "Make this draggable sheet preserve release velocity and remain grabbable while it settles."
+  },
+  {
+    "id": "trigger-web-adaptation",
+    "should_trigger": true,
+    "prompt": "Make this React dashboard feel Apple-quality without copying macOS chrome."
+  },
+  {
+    "id": "trigger-figma-audit",
+    "should_trigger": true,
+    "prompt": "Audit these iPad Figma frames against the HIG, including split view and Pencil use."
+  },
+  {
+    "id": "trigger-watch",
+    "should_trigger": true,
+    "prompt": "Design a glanceable watch workout screen that works with the Digital Crown."
+  },
+  {
+    "id": "trigger-vision",
+    "should_trigger": true,
+    "prompt": "Review gaze target sizing and window placement in this visionOS prototype."
+  },
+  {
+    "id": "no-trigger-fruit",
+    "should_trigger": false,
+    "prompt": "Draw a watercolor illustration of a red apple and a pear."
+  },
+  {
+    "id": "no-trigger-company-finance",
+    "should_trigger": false,
+    "prompt": "Summarize Apple quarterly earnings and compare revenue year over year."
+  },
+  {
+    "id": "no-trigger-backend",
+    "should_trigger": false,
+    "prompt": "Optimize this PostgreSQL query and add an index migration."
+  },
+  {
+    "id": "no-trigger-material-android",
+    "should_trigger": false,
+    "prompt": "Build a native Android screen strictly following Material 3 Expressive."
+  },
+  {
+    "id": "no-trigger-generic-css",
+    "should_trigger": false,
+    "prompt": "Center this div and fix the grid wrapping at 800 pixels."
+  },
+  {
+    "id": "no-trigger-logo",
+    "should_trigger": false,
+    "prompt": "Create a logo for an orchard called Apple Grove."
+  }
+]

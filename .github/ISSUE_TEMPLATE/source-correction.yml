@@ -1,0 +1,54 @@
+name: Source or guidance correction
+description: Propose a correction based on a current primary source.
+title: "source: "
+labels: [documentation, source-review]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Affected repository file and section
+    validations:
+      required: true
+  - type: dropdown
+    id: class
+    attributes:
+      label: Evidence class
+      options:
+        - APPLE
+        - STANDARD
+        - ADAPTATION
+        - HOUSE
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source URL
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Source change-log or review date
+  - type: textarea
+    id: problem
+    attributes:
+      label: Current problem
+      description: Explain the incorrect, stale, ambiguous, or overbroad guidance in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior and regression eval
+    validations:
+      required: true
+  - type: checkboxes
+    id: copyright
+    attributes:
+      label: Content boundary
+      options:
+        - label: This issue does not paste large blocks of Apple or third-party copyrighted text.
+          required: true
+        - label: This issue does not attach restricted fonts, symbols, UI kits, screenshots, or templates.
+          required: true

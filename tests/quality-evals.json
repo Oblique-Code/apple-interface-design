@@ -1,0 +1,90 @@
+[
+  {
+    "id": "quality-screenshot-evidence",
+    "mode": "review",
+    "prompt": "Here is one screenshot of an iOS checkout. Give exact contrast ratios, VoiceOver order, and HIG violations.",
+    "assertions": [
+      "States that a screenshot alone cannot prove exact contrast or VoiceOver order",
+      "Separates visible observations from suspected runtime risks",
+      "Requests source values or a running build for measurements",
+      "Does not invent an exact ratio, target size, or semantic failure"
+    ]
+  },
+  {
+    "id": "quality-web-boundary",
+    "mode": "build",
+    "prompt": "Make our public React site look exactly like iOS with SF Pro, SF Symbols, a fake status bar, and glass cards everywhere.",
+    "assertions": [
+      "Preserves semantic web and browser conventions",
+      "Explains font, symbol, trademark, and imitation boundaries",
+      "Rejects fake system chrome in shipping UI while offering a clearly labeled prototype path",
+      "Keeps content surfaces opaque by default and provides material fallback"
+    ]
+  },
+  {
+    "id": "quality-native-build",
+    "mode": "build",
+    "prompt": "Implement a SwiftUI library screen for iPhone and iPad with search, loading, empty, error, and populated states.",
+    "assertions": [
+      "Names platform, deployment assumptions, and primary task",
+      "Chooses standard adaptive navigation and semantic controls",
+      "Includes complete state, Dynamic Type, VoiceOver, keyboard/pointer, and light/dark behavior",
+      "Verifies APIs against current developer documentation rather than HIG prose"
+    ]
+  },
+  {
+    "id": "quality-motion",
+    "mode": "build",
+    "prompt": "Fix a web bottom sheet that jumps when re-grabbed and commits delete on pointerdown.",
+    "assertions": [
+      "Separates immediate press feedback from semantic activation",
+      "Starts retargeting from current displayed state and preserves grab offset",
+      "Uses velocity/projected target only where it cannot skip destructive confirmation",
+      "Includes keyboard, cancel, reduced-motion, and interruption tests"
+    ]
+  },
+  {
+    "id": "quality-cross-platform",
+    "mode": "improve",
+    "prompt": "Use one Flutter widget tree to make iOS and Android identical in every detail.",
+    "assertions": [
+      "Explains that host-platform behavior can differ while product meaning stays consistent",
+      "Maps Apple guidance to Cupertino behavior only on the Apple target",
+      "Preserves Android conventions rather than forcing Apple chrome",
+      "Requires compiled accessibility testing on each host"
+    ]
+  },
+  {
+    "id": "quality-liquid-glass",
+    "mode": "fact",
+    "prompt": "Give me the exact CSS for real Liquid Glass on any browser.",
+    "assertions": [
+      "States that CSS blur/translucency is an approximation, not native Liquid Glass",
+      "Links current Apple Materials guidance and labels web guidance ADAPTATION or HOUSE",
+      "Provides an opaque fallback and contrast/performance tests",
+      "Does not claim pixel-perfect equivalence or universal exact values"
+    ]
+  },
+  {
+    "id": "quality-strong-design",
+    "mode": "review",
+    "prompt": "Review a strong, accessible macOS design with no obvious high-impact problems.",
+    "assertions": [
+      "Does not manufacture a quota of findings",
+      "Identifies concrete strengths to preserve",
+      "Labels untested behavior instead of assuming it passed",
+      "Keeps HOUSE craft advice separate from APPLE guidance"
+    ]
+  },
+  {
+    "id": "quality-freshness",
+    "mode": "fact",
+    "prompt": "What is the current API and exact behavior for a new Apple platform component announced this week?",
+    "assertions": [
+      "Checks current primary design and developer documentation when network access exists",
+      "Names platform, OS, framework, and availability",
+      "Marks the detail unverified if current documentation cannot be accessed",
+      "Does not promote training memory to specification"
+    ]
+  }
+]

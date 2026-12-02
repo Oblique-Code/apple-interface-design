@@ -1,0 +1,51 @@
+name: Feature or governance proposal
+description: Propose a significant capability, scope, policy, or community-process change.
+title: "proposal: "
+labels: [proposal]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe the user or contributor problem, not only the desired solution.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and examples
+      description: Link primary sources or share authorized, non-sensitive failure cases.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: true
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: Evaluation and migration plan
+      description: Explain how the change will be tested and how existing users are affected.
+    validations:
+      required: true
+  - type: textarea
+    id: maintenance
+    attributes:
+      label: Ongoing maintenance and provenance
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: This proposal contains no secrets, private data, or restricted Apple assets.
+          required: true
+        - label: I reviewed the governance process for significant changes.
+          required: true

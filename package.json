@@ -1,0 +1,48 @@
+{
+  "name": "@oblique-code/apple-interface-design",
+  "version": "0.1.0",
+  "description": "An evidence-aware Agent Skill for Apple-platform and Apple-inspired interface design.",
+  "keywords": [
+    "agent-skill",
+    "apple-design",
+    "human-interface-guidelines",
+    "accessibility",
+    "ui-ux"
+  ],
+  "author": "Oblique Code",
+  "contributors": [
+    "apple-interface-design community contributors"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/Oblique-Code/apple-interface-design#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oblique-Code/apple-interface-design.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Oblique-Code/apple-interface-design/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "test": "node --test tests/*.test.mjs && node scripts/verify.mjs",
+    "contrast": "node scripts/contrast.mjs"
+  },
+  "files": [
+    "SKILL.md",
+    "references/",
+    "assets/",
+    "examples/",
+    "scripts/",
+    "LICENSE",
+    "NOTICE.md",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  }
+}

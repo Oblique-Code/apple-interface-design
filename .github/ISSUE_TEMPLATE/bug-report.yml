@@ -1,0 +1,50 @@
+name: Skill behavior bug
+description: Report incorrect activation, routing, instruction following, or script behavior.
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Original task
+      description: Remove private data and include the exact prompt or reproduction.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version or commit
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Agent client and model configuration
+      description: Include only information you are permitted to share.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and files loaded
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and source links
+  - type: checkboxes
+    id: provenance
+    attributes:
+      label: Submission checks
+      options:
+        - label: I removed secrets, private data, and restricted Apple assets.
+          required: true
+        - label: I searched existing issues and eval cases.
+          required: true
